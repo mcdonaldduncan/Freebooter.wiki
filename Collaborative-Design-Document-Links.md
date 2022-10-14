@@ -1,0 +1,2 @@
+## [Art Design Doc](https://columbiacollege.sharepoint.com/:w:/s/GameDesign2FA22section01copy/EXquhwUS6R5NvqZCJHBcedUBhZeBrmfFS0180dz7UCiExQ?e=l2YpUC)
+## [Game Design Doc](https://columbiacollege.sharepoint.com/:w:/s/GameDesign2FA22section01copy/EZ642n-zkvVGr2prn6LZfm0BOlhudiKo5oWZFl8IfqLl7Q?e=35dwqO)
