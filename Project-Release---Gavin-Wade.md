@@ -1,5 +1,4 @@
 # Project Release 1 Impact
-***
 ### Oct 20, 2022
 ***
 For this first iteration of the release I had contributed to most of the used VFX such as the bullet and laser tracer, muzzle flashes, as well as the bullet impacts. 
