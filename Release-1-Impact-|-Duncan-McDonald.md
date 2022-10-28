@@ -5,7 +5,9 @@ One of the largest tasks I had to tackle for this release was the creation of a 
 
 The current lobby system handles anonymous authentication through Unity auth before attempting to join any available lobbies. If no lobbies are found, a new lobby will be created and the player will spawn into the game to await other players.
 
+### Authentication
 
+[]()
 
 
 ## Network AI Conversion
