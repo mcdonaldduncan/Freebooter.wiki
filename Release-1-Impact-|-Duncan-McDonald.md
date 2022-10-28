@@ -23,7 +23,7 @@ Using the CreateLobby() and QuickJoinLobby() methods we can make our create or j
 ## Network AI Conversion
 Another sizeable task for this release was converting AI created by other team members for use over network play. The major hurdles with this task were target assignment and handling synchronized spawning and despawning when either player defeats the enemy.
 
-For target assignment I removed persistent knowledge of the target transform in favor of hosting a player array on a PlayerManager singleton script. The player manager script has a method to find all players in the scene that gets called any time a player spawns or despawns, this keeps the target array accurate at all times. Enemies can now target either player held in the player manager.
+For target assignment I removed persistent knowledge of the target transform in favor of hosting a target array on a PlayerManager singleton script. The player manager script has a method to find all players in the scene that gets called any time a player spawns or despawns, this keeps the target array accurate at all times. Enemies can now target either player held in the player manager.
 
 To synchronize despawn of network objects I used a server RPC to have the server execute despawn code for all objects that match the network id passed to the method.
 
