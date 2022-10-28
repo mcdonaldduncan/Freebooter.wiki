@@ -7,7 +7,7 @@ The current lobby system handles anonymous authentication through Unity auth bef
 
 ### Authentication
 
-[]()
+![image](https://raw.githubusercontent.com/mcdonaldduncan/ImpactImages/main/Auth.PNG)
 
 
 ## Network AI Conversion
