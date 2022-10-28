@@ -24,5 +24,10 @@ The assault rifle is a automatic weapon capable of high precision. As a result I
 
 The shotgun has the largest spread out of the three weapons. This is reflected by the large spacing between the dot and lines. I also designed it to give the player an idea of the shape of the bullet spread.
 
+# Reload Prompt
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=QcQH06EbAF0)](https://youtu.be/QcQH06EbAF0)
+
+At first I didn't think to add this, but some people on the team weren't aware we had a reload mechanic. As a result, I created a script that checked the players ammo for their current gun. If it is at 25% or less, the player will be prompted to reload. 
+
 
 
