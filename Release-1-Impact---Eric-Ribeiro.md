@@ -36,6 +36,7 @@ Other states are
 I want to make it clear that I did NOT make the VFX itself, but I did implement it into the game. 
 
 If the bullet hits something that has the IDamageble interface, it will cause play a VFX, in this case, a blood splatter.
+
 ![image](https://user-images.githubusercontent.com/71297100/198500530-552c7f67-b902-462d-affa-01a6d2efea17.png)
 
 ***
