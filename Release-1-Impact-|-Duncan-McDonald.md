@@ -11,9 +11,9 @@ The current lobby system handles anonymous authentication through Unity auth bef
 ### Quick Join Lobby
 ![image](https://raw.githubusercontent.com/mcdonaldduncan/ImpactImages/main/QuickJoinLobby.PNG)
 
+### Create or Join Lobby
 Using the CreateLobby() and QuickJoinLobby() methods we can make our create or join method which will attempt to join any available lobby before creating one.
 
-### Create or Join Lobby
 ![image](https://raw.githubusercontent.com/mcdonaldduncan/ImpactImages/main/CreateOrJoinLobby.PNG)
 
 ### Authentication
