@@ -1,4 +1,4 @@
-# Major Contribution
+# Major Contribution (10/21/22)
 My biggest contribution to this release was my work on the User Interface. I designed and programmed most of the functionality while working with our programmer on features that would help me best communicate information to the player. 
 
 # Healthbar
