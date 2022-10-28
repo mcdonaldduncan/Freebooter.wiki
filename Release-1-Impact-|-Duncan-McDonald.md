@@ -31,18 +31,20 @@ To synchronize despawn of network objects I used a server RPC to have the server
 ![image](https://raw.githubusercontent.com/mcdonaldduncan/ImpactImages/main/FindTarget.PNG)
 
 ### Server RPC to Despawn Enemy on all clients
-![image](https://raw.githubusercontent.com/mcdonaldduncan/ImpactImages/main/FindTarget.PNG)
+![image](https://raw.githubusercontent.com/mcdonaldduncan/ImpactImages/main/EnemyDespawn.PNG)
 
 
 ## Additional Learning
 Working with netcode for the first time has been an incredible learning experience, these are just some of the interesting steps that had to be taken along the way.
 
-When players spawn into the scene, they bring with them their own gameobject but they also bring into the scene a gameobject to represent other players. These gameobjects get synchronized to the actions of the other player but it lives on each client individually. Because our game is first person, each player needs their own camera, unfortunately, this means a player object with a camera is spawned multiple times when you enter. To counter this, we need to instruct the player script on which components should stay active.
 
 ### Spawning and Despawning Players
+When players spawn into the scene, they bring with them their own gameobject but they also bring into the scene a gameobject to represent other players. These gameobjects get synchronized to the actions of the other player but it lives on each client individually. Because our game is first person, each player needs their own camera, unfortunately, this means a player object with a camera is spawned multiple times when you enter. To counter this, we need to instruct the player script on which components should stay active.
+
 ![image](https://raw.githubusercontent.com/mcdonaldduncan/ImpactImages/main/OnSpawn.PNG)
 
-Another interesting step that had to be implemented is a lobby heartbeat. Lobbies measure activity when a client connects or disconnects. Since the lobby has a 30 second timeout timer, we need to give the lobby a 15 second "heartbeat" as long as the host is connected.
 
 ### Lobby Heartbeat
+Another interesting step that had to be implemented is a lobby heartbeat. Lobbies measure activity when a client connects or disconnects. Since the lobby has a 30 second timeout timer, we need to give the lobby a 15 second "heartbeat" as long as the host is connected.
+
 ![image](https://raw.githubusercontent.com/mcdonaldduncan/ImpactImages/main/Heartbeat.PNG)
