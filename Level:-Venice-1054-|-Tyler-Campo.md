@@ -89,3 +89,15 @@ This time we were able to get a lot of playtesting done and below is a list of p
 3. Water didn't harm him and he walked on it to skip the boat segment. 
 
 ### Angelica 
+1. Was confused by bookstore jumping puzzle.
+2. Was startled by the sudden appearance of enemies on 2F of bookstore. Ended up figuring out a way to exploit their AI.
+3. Utilized cover in soldier encounter on 2F of bookstore.
+4. Level was too hard for them to beat, but mentioned how they felt motivated to keep trying.
+5. Water hazard wasn't hazardous. 
+
+### David
+1. Suggested the first key is visible to the player.
+2. Noticed various geometry in the bookstore that could be misleading for players. 
+3. Suggested health pickups to populate level and help players last longer.
+4. Was confused by turret puzzle fight.
+5. Level wasn't very representative of Venice in certain locations. 
