@@ -50,7 +50,7 @@ I used the bubble map to get a sense of the level progression as well as what pu
 ![image](https://user-images.githubusercontent.com/82006286/204956590-5b5795f5-0296-4b52-975e-3001365175b4.png)
 The Top Down gives a sense of space to the level, as well as maps out the events and enemies of the level. 
 
-# First Iteration (11/10/22)
+# First Iteration (11/4/22)
 I made a 3D level based on my first top down. Some features and enemies weren't ready to use at the time of making this level.
 
 https://youtu.be/s48mTzoBqqo
@@ -64,13 +64,13 @@ Instead of playtesting, the team played it together and I received feedback this
 5. Level lacked verticality / felt flat.
 6. More interesting shapes and props.
 
-# Second Iteration
+# Second Iteration (11/20/22)
 Based on the internal feedback I got from the team, I updated the map.
+
+https://youtu.be/-FkHU3Y_6vE
 
 ## Playtesting Feedback
 This time we were able to get a lot of playtesting done and below is a list of playtesters and what they had to say.
-
-https://youtu.be/-FkHU3Y_6vE
 
 ### Ricky
 1. Was unsure if the turret would shoot. Delay too long?
