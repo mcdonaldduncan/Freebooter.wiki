@@ -70,6 +70,8 @@ Based on the internal feedback I got from the team, I updated the map.
 ## Playtesting Feedback
 This time we were able to get a lot of playtesting done and below is a list of playtesters and what they had to say.
 
+https://youtu.be/-FkHU3Y_6vE
+
 ### Ricky
 1. Was unsure if the turret would shoot. Delay too long?
 2. Suggested we added checkpoints.
