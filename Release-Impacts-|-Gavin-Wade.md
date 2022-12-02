@@ -18,7 +18,7 @@ The first picture below is the first iteration of the top down map for the level
 
 ![BunkerV1.0](https://user-images.githubusercontent.com/94082783/205239480-23a9ca59-4a9b-4093-8d90-e17530564c73.png)
 ![BunkerV2.0](https://user-images.githubusercontent.com/94082783/205239489-6bd34ce3-6bb7-42b6-9154-eecb12497cf1.png)
-***
+
 When greyboxing I take the approach of getting all of the floors laid out then adding the walls to that. Upon finishing those I then find it easier for myself to work room to room and filling those out. The Hanger, largest room on the right, created the most difficulty when trying to envision the level as it was open yet needed to be restricted. To do such I created the red object shown in the pictures below to mark the area being filled. 
 
 ![BunkerFloor](https://user-images.githubusercontent.com/94082783/205241062-1eac930e-469f-4e6d-bb71-abe52a38fd44.PNG)
