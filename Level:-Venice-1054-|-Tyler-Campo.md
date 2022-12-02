@@ -103,3 +103,32 @@ This time we were able to get a lot of playtesting done and below is a list of p
 3. Suggested health pickups to populate level and help players last longer.
 4. Was confused by turret puzzle fight.
 5. Level wasn't very representative of Venice in certain locations. 
+
+
+# Feedback Iterations
+1.**Before**
+![image](https://user-images.githubusercontent.com/82006286/205208453-fa1e919f-6734-453d-9c01-caae694b6435.png)
+
+**After**
+![image](https://user-images.githubusercontent.com/82006286/205208561-e158eefc-df07-42cd-ae61-0dcc8a9ecd8b.png)
+This change was in response to a suggestion made by a playtester that the first key the player encounters is clearly visible to them. I agreed with this and made the change. 
+
+
+
+2. **Before**
+![image](https://user-images.githubusercontent.com/82006286/205208846-1a33c02c-d53b-4086-9c8e-e8a5dbcf170d.png)
+
+
+**After**
+![image](https://user-images.githubusercontent.com/82006286/205208915-122b1a84-c7cc-4a56-aace-18c73caf16fc.png)
+A few playtesters noticed these gaps in the fallen bookshelves. What were supposed to be decorative barriers ended up being a confusing piece of geometry. They would try to walk through them, even if it led nowhere. I made changes to several of these barriers to avoid that confusion. 
+
+
+
+3. **Before**
+![image](https://user-images.githubusercontent.com/82006286/205209327-75c2091e-f3fa-411e-9cfe-ab83b200f12d.png)
+
+
+**After**
+![image](https://user-images.githubusercontent.com/82006286/205209357-b35253dc-ec4c-48c6-8c53-621478637ebb.png)
+This was a major difficulty spike for many players. The issue I identified this being was that the intended way to go about this encounter wasn't clear enough to players. I wanted players to take a moment to avoid gunfire instead of running and gunning. I altered the arena to better nudge the player in this intended way of playing. I might return to this later to further refine it. 
