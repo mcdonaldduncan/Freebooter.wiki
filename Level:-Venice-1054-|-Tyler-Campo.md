@@ -1,4 +1,4 @@
-This page is a document of my design process while creating a map for our game.
+This page is a document of my design process while creating my level for Void Dogs.
 
 # Theme
 The general theme we decided for our game was space outlaws. Even though it sounds vague, it was enough for me to come up with a compelling level that conveyed the space outlaws theme.
