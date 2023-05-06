@@ -6,3 +6,5 @@
 * ShipFlyby (Charon-13): https://freesound.org/people/m_cel/sounds/534856/
 * Alien Spit (Charon-13): https://freesound.org/people/mrickey13/sounds/515619/
 * Insect Buzz (Charon-13): https://freesound.org/people/smytheagain/sounds/502994/
+* Elevator Music (Charon-13): https://freesound.org/people/BlondPanda/sounds/659889/
+* Steampunk Lab Sounds (Charon-13): https://freesound.org/people/wlabarron/sounds/509117/
