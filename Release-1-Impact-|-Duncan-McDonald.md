@@ -1,5 +1,5 @@
 # Major Contributions
-[Release 2 Impact](https://mcdonaldduncan.github.io/)
+[Release 2 Impact](https://mcdonaldduncan.github.io/release2.html)
 
 ## Lobby System
 One of the largest tasks I had to tackle for this release was the creation of a lobby system. This is only a first iteration and has not been expanded to full functionality but it serves our purpose for quick testing.
